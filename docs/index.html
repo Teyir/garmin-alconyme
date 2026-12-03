@@ -57,11 +57,27 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <a class="btn btn--go" href="#admission"><span class="btn__lamp" aria-hidden="true"></span>Demander son admission</a>
       <a class="btn btn--line" href="#statuts">Lire les statuts</a>
     </p>
-    <p class="fineprint">Les Sables d’Olonne · Nantes · Clisson et alentours</p>
+    <dl class="dataplate">
+      <div><dt>Secteurs</dt><dd>Les Sables d’Olonne · Nantes · Clisson et alentours</dd></div>
+      <div><dt>Bureau</dt><dd>Thomas et Simon</dd></div>
+      <div><dt>Situation</dt><dd>En cours de constitution</dd></div>
+    </dl>
   </div>
 
   <div class="plate deck__panel" id="tableau">
     <h2 class="sr-only">Tableau de bord d’une séance</h2>
+
+    <div class="console">
+      <div class="console__log">
+        <p class="status"><span class="status__label">Statut d’entraînement</span><span class="counter"><span class="counter__label">Tournées</span> <b id="compteur">0</b> / 8</span><strong id="statut">Productif</strong></p>
+        <p class="journal" id="journal" aria-live="polite">Séance non commencée. Tous les paramètres sont nominaux.</p>
+      </div>
+      <div class="console__controls">
+        <button class="btn btn--go" type="button" id="servir"><span class="btn__lamp" aria-hidden="true"></span><span id="servir-label">Servir une tournée</span></button>
+        <button class="btn btn--line btn--raz" type="button" id="raz" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.3-5.2M7.5 3v4.2h4.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Remise à zéro</span></button>
+      </div>
+    </div>
+
     <ul class="sixpack" role="list">
       <li class="gauge"><div class="gauge__bezel"><svg id="g-battery" viewBox="0 0 200 200" role="img" aria-label="Body Battery"></svg></div><p class="placard">Body Battery</p></li>
       <li class="gauge"><div class="gauge__bezel"><svg id="g-assiette" viewBox="0 0 200 200" role="img" aria-label="Assiette du membre"></svg></div><p class="placard">Assiette</p></li>
@@ -71,24 +87,19 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <li class="gauge"><div class="gauge__bezel"><svg id="g-recup" viewBox="0 0 200 200" role="img" aria-label="Temps de récupération"></svg></div><p class="placard">Récupération</p></li>
     </ul>
 
-    <ul class="lamps" role="list" aria-label="Voyants">
-      <li class="lamp lamp--ok" data-from="1">Hydratation</li>
-      <li class="lamp lamp--caution" data-from="2">Clés remises</li>
-      <li class="lamp lamp--caution" data-from="4">Synchro différée</li>
-      <li class="lamp lamp--warn" data-from="6">Retour à pied</li>
-    </ul>
-
-    <div class="console">
-      <div class="console__log">
-        <p class="status"><span class="status__label">Statut d’entraînement</span> <strong id="statut">Productif</strong></p>
-        <p class="journal" id="journal" aria-live="polite">Séance non commencée. Tous les paramètres sont nominaux.</p>
-      </div>
-      <div class="console__controls">
-        <p class="counter" aria-hidden="true"><span class="counter__label">Tournées</span><span class="counter__value"><b id="compteur">0</b> / 8</span></p>
-        <button class="btn btn--go" type="button" id="servir"><span class="btn__lamp" aria-hidden="true"></span><span id="servir-label">Servir une tournée</span></button>
-        <button class="btn btn--line" type="button" id="raz" disabled>Remise à zéro</button>
+    <div class="side">
+      <ul class="lamps" role="list" aria-label="Voyants">
+        <li class="lamp lamp--ok" data-from="0">Hydratation</li>
+        <li class="lamp lamp--caution" data-from="2">Clés remises</li>
+        <li class="lamp lamp--caution" data-from="4">Synchro différée</li>
+        <li class="lamp lamp--warn" data-from="6">Retour à pied</li>
+      </ul>
+      <div class="dim">
+        <button class="knob" type="button" id="eclairage" aria-describedby="eclairage-etat"><span class="knob__cap" aria-hidden="true"></span><span class="sr-only">Éclairage du tableau</span></button>
+        <p class="placard">Éclairage <span id="eclairage-etat" aria-live="polite">plein</span></p>
       </div>
     </div>
+
     <p class="synthetic">Simulation de séance. Valeurs illustratives, sans rapport avec un membre réel.</p>
     <noscript><p class="synthetic">Le tableau de bord nécessite JavaScript. À la première tournée, la Body Battery décroît et la VO2max déclarée progresse.</p></noscript>
   </div>
@@ -108,14 +119,14 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   </div>
   <figure class="view">
     <img src="assets/img/reunion.jpg" width="1264" height="848" loading="lazy" alt="Huit sportifs en tenue, assis en cercle dans l’arrière-salle d’un bar, une pinte à la main, écoutent l’un d’eux qui parle debout, la main sur le cœur.">
-    <figcaption class="placard">Réunion de secteur · Image générée par IA</figcaption>
+    <figcaption class="placard">Réunion de secteur · Image générée par&nbsp;IA</figcaption>
   </figure>
 </section>
 
 <section class="plate sheet sheet--protocole" id="protocole" aria-labelledby="h-protocole">
   <figure class="view view--tall">
     <img src="assets/img/poignet.jpg" width="888" height="1112" loading="lazy" alt="Un avant-bras posé sur un comptoir en zinc, montre de sport au poignet, à côté d’une pinte pleine, d’une paire de gants et d’une clé de voiture.">
-    <figcaption class="placard">Poste de récupération · Image générée par IA</figcaption>
+    <figcaption class="placard">Poste de récupération · Image générée par&nbsp;IA</figcaption>
   </figure>
   <div class="sheet__text">
     <h2 id="h-protocole">Protocole de séance</h2>
@@ -193,7 +204,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <section class="plate sheet sheet--parrain" id="parrainage" aria-labelledby="h-parrain">
   <figure class="view">
     <img src="assets/img/parrain.jpg" width="1200" height="896" loading="lazy" alt="Au comptoir, un coureur aux tempes grises pose la main sur l’épaule d’un coureur plus jeune, qui regarde sa montre, la tête baissée.">
-    <figcaption class="placard">Entretien de parrainage · Image générée par IA</figcaption>
+    <figcaption class="placard">Entretien de parrainage · Image générée par&nbsp;IA</figcaption>
   </figure>
   <div class="sheet__text">
     <h2 id="h-parrain">Le parrainage</h2>
@@ -211,7 +222,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <section class="plate sheet sheet--secteurs" id="secteurs" aria-labelledby="h-secteurs">
   <figure class="view view--wide">
     <img src="assets/img/retour.jpg" width="1376" height="768" loading="lazy" alt="Cinq coureurs vus de dos rentrent à pied, de nuit, dans une rue pavée, deux d’entre eux se tenant par l’épaule.">
-    <figcaption class="placard">Retour à pied, article 5 · Image générée par IA</figcaption>
+    <figcaption class="placard">Retour à pied, article 5 · Image générée par&nbsp;IA</figcaption>
   </figure>
   <div class="sheet__head">
     <h2 id="h-secteurs">Trois secteurs</h2>
@@ -232,7 +243,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   </div>
   <figure class="view">
     <img src="assets/img/fondateurs.jpg" width="1032" height="896" loading="lazy" alt="Deux hommes en tenue de course, vus de dos, assis côte à côte au comptoir d’un bar, une pinte devant chacun.">
-    <figcaption class="placard">Le bureau, vu de dos · Image générée par IA</figcaption>
+    <figcaption class="placard">Le bureau, vu de dos · Image générée par&nbsp;IA</figcaption>
   </figure>
 </section>
 
@@ -278,7 +289,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <label for="f-aveu">Je reconnais avoir déjà détaillé une sortie à une personne qui ne l’avait pas demandé.</label>
       <p class="error" id="e-aveu" hidden>Cette reconnaissance est la première étape. Elle est obligatoire.</p>
     </div>
-    <button class="btn btn--go" type="submit"><span class="btn__lamp" aria-hidden="true"></span>Déposer la demande</button>
+    <button class="btn btn--go" type="submit" id="deposer"><span class="btn__lamp" aria-hidden="true"></span><span id="deposer-label">Déposer la demande</span></button>
     <p class="result" id="resultat" role="status" tabindex="-1" hidden></p>
   </form>
 </section>
@@ -292,7 +303,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <li>Association en cours de constitution, sans existence juridique à ce jour.</li>
     <li>Sans lien avec Garmin Ltd. ni avec les Alcooliques Anonymes. Garmin et Body Battery sont des marques de Garmin Ltd.</li>
     <li>Les photographies sont des images générées par intelligence artificielle. Elles ne représentent aucune personne réelle.</li>
-    <li>Caractères League Gothic, Routed Gothic et B612, sous licence SIL Open Font.</li>
+    <li>Caractères League Gothic, Routed Gothic et B612, sous licence SIL Open Font License.</li>
   </ul>
   <p class="foot__law">L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>
 </footer>

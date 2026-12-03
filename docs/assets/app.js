@@ -68,9 +68,9 @@
         h += `<text class="num" x="${f(x)}" y="${f(y)}">${v}</text>`;
       }
     }
-    h += `<text class="unit" x="100" y="177">${c.unit}</text>`;
-    h += '<rect class="window" x="80" y="140" width="40" height="21" rx="2"/><text class="readout" x="100" y="151"></text>';
-    h += '<path class="trend" d="M100 119l5.5 9h-11z"/>';
+    h += `<text class="unit" x="100" y="181">${c.unit}</text>`;
+    h += '<rect class="window" x="76" y="133" width="48" height="25" rx="2"/><text class="readout" x="100" y="146"></text>';
+    h += '<path class="trend" d="M100 115l5.5 9h-11z"/>';
     h += '<g class="needle"><path d="M100 40l3.2 58-3.2 16-3.2-16z"/></g><circle class="hub" cx="100" cy="100" r="8.5"/>';
     svg.innerHTML = h;
     return {
@@ -88,11 +88,10 @@
     let h = '<defs><clipPath id="att-clip"><circle cx="100" cy="100" r="88"/></clipPath></defs><circle class="face" cx="100" cy="100" r="100"/>';
     h += '<g clip-path="url(#att-clip)"><g class="horizon"><rect class="sky" x="-200" y="-300" width="600" height="400"/><rect class="ground" x="-200" y="100" width="600" height="400"/><line class="hline" x1="-200" y1="100" x2="400" y2="100"/>';
     for (const p of [10, 20]) {
-      const w = p === 10 ? 13 : 22;
+      const w = p === 10 ? 14 : 26;
       for (const sign of [-1, 1]) {
         const y = 100 + sign * p * 1.7;
         h += `<line class="ladder" x1="${100 - w}" y1="${y}" x2="${100 + w}" y2="${y}"/>`;
-        h += `<text class="ladder-num" x="${100 - w - 9}" y="${y}">${p}</text><text class="ladder-num" x="${100 + w + 9}" y="${y}">${p}</text>`;
       }
     }
     h += '</g></g><circle class="shroud" cx="100" cy="100" r="92"/>';
@@ -116,7 +115,7 @@
     for (let a = 0; a < 360; a += 5) {
       const len = a % 30 === 0 ? 13 : a % 10 === 0 ? 9 : 5;
       h += `<line class="tick${a % 30 === 0 ? ' tick--major' : ''}" x1="100" y1="13" x2="100" y2="${13 + len}" transform="rotate(${a} 100 100)"/>`;
-      if (a % 30 === 0) h += `<text class="num" x="100" y="39" transform="rotate(${a} 100 100)">${names[a / 30]}</text>`;
+      if (a % 30 === 0) h += `<text class="num" x="100" y="41" transform="rotate(${a} 100 100)">${names[a / 30]}</text>`;
     }
     h += '</g><path class="lubber" d="M94 3h12l-6 10z"/>';
     h += '<path class="walker" d="M100 62l15 50-15-11-15 11z"/>';
@@ -251,6 +250,19 @@
     render();
   }
 
+  // Éclairage du tableau : trois positions.
+  const knob = $('eclairage');
+  const knobState = $('eclairage-etat');
+  if (knob && knobState) {
+    const levels = ['plein', 'réduit', 'nuit'];
+    let level = 0;
+    knob.addEventListener('click', () => {
+      level = (level + 1) % levels.length;
+      el.tableau.dataset.dim = String(level);
+      knobState.textContent = levels[level];
+    });
+  }
+
   // Transmission de la page
   const partager = $('partager');
   const partageEtat = $('partage-etat');
@@ -281,6 +293,8 @@
     const vo2 = $('f-vo2');
     const aveu = $('f-aveu');
     const resultat = $('resultat');
+    const deposer = $('deposer');
+    const deposerLabel = $('deposer-label');
     const checks = [
       [prenom, $('e-prenom'), () => prenom.value.trim().length > 0],
       [vo2, $('e-vo2'), () => vo2.value !== '' && Number(vo2.value) >= 20 && Number(vo2.value) <= 90],
@@ -295,6 +309,12 @@
     for (const [input, error, ok] of checks) {
       input.addEventListener('input', () => { if (input.getAttribute('aria-invalid') === 'true') validate(input, error, ok); });
     }
+    form.addEventListener('input', () => {
+      if (!deposer.disabled) return;
+      deposer.disabled = false;
+      deposer.classList.remove('is-done');
+      deposerLabel.textContent = 'Déposer la demande';
+    });
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const invalid = checks.filter(([input, error, ok]) => !validate(input, error, ok));
@@ -319,6 +339,9 @@
       );
       resultat.hidden = false;
       resultat.focus();
+      deposer.disabled = true;
+      deposer.classList.add('is-done');
+      deposerLabel.textContent = 'Demande déposée';
     });
   }
 })();
