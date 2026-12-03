@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T22:58:27+00:00",
+  "title": "Design System: Garmin AlcoNyme",
+  "extensions": {
+    "colorMeta": {
+      "radium": {
+        "role": "primary",
+        "displayName": "Radium Green",
+        "canonical": "#7cff9e",
+        "oklch": "oklch(90.2% 0.177 150.0)",
+        "tonalRamp": [
+          "#001101",
+          "#012e10",
+          "#045022",
+          "#0a7535",
+          "#019d47",
+          "#37c365",
+          "#64e989",
+          "#c8ffd2"
+        ]
+      },
+      "radium-band": {
+        "role": "primary",
+        "displayName": "Radium Band",
+        "canonical": "#5fd67a",
+        "oklch": "oklch(78.6% 0.168 148.7)",
+        "tonalRamp": [
+          "#001101",
+          "#002f0d",
+          "#00511e",
+          "#067530",
+          "#119c43",
+          "#48c166",
+          "#70e78a",
+          "#c9ffd0"
+        ]
+      },
+      "radium-rim": {
+        "role": "primary",
+        "displayName": "Radium Rim",
+        "canonical": "#3f9a5c",
+        "oklch": "oklch(61.5% 0.128 151.3)",
+        "tonalRamp": [
+          "#001102",
+          "#002e11",
+          "#005123",
+          "#0c7539",
+          "#3c975a",
+          "#62bc7b",
+          "#87e19f",
+          "#c6ffd3"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Caution Amber",
+        "canonical": "#ffb000",
+        "oklch": "oklch(81.2% 0.170 76.4)",
+        "tonalRamp": [
+          "#160800",
+          "#342100",
+          "#5a3b00",
+          "#815808",
+          "#ac7608",
+          "#da9605",
+          "#febb4d",
+          "#feecd1"
+        ]
+      },
+      "red": {
+        "role": "tertiary",
+        "displayName": "Warning Red",
+        "canonical": "#ff4b3e",
+        "oklch": "oklch(66.9% 0.218 28.5)",
+        "tonalRamp": [
+          "#220000",
+          "#4d0001",
+          "#800204",
+          "#b7080b",
+          "#e83229",
+          "#ff7364",
+          "#feb4a9",
+          "#fee9e6"
+        ]
+      },
+      "red-text": {
+        "role": "tertiary",
+        "displayName": "Warning Red Text",
+        "canonical": "#ff8377",
+        "oklch": "oklch(74.7% 0.153 27.0)",
+        "tonalRamp": [
+          "#220000",
+          "#4d0003",
+          "#80020a",
+          "#a7332d",
+          "#ce574e",
+          "#f67b6f",
+          "#fdb4aa",
+          "#fee9e6"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Night Panel",
+        "canonical": "#06080a",
+        "oklch": "oklch(13.3% 0.006 244.3)",
+        "tonalRamp": [
+          "#090b0e",
+          "#232528",
+          "#3f4245",
+          "#5e6265",
+          "#7f8386",
+          "#a2a5a9",
+          "#c6cacd",
+          "#ebeff2"
+        ]
+      },
+      "plate": {
+        "role": "neutral",
+        "displayName": "Matte Plate",
+        "canonical": "#0f1318",
+        "oklch": "oklch(18.5% 0.012 254.1)",
+        "tonalRamp": [
+          "#080b10",
+          "#21252b",
+          "#3e4248",
+          "#5d6268",
+          "#7d838a",
+          "#a0a6ad",
+          "#c4cad1",
+          "#e9eff7"
+        ]
+      },
+      "plate-hi": {
+        "role": "neutral",
+        "displayName": "Plate Highlight",
+        "canonical": "#141a21",
+        "oklch": "oklch(21.5% 0.017 252.5)",
+        "tonalRamp": [
+          "#070c12",
+          "#1f262d",
+          "#3c434b",
+          "#5b626b",
+          "#7b838c",
+          "#9ea6af",
+          "#c2cad4",
+          "#e7effa"
+        ]
+      },
+      "face": {
+        "role": "neutral",
+        "displayName": "Dial Face",
+        "canonical": "#090b0e",
+        "oklch": "oklch(14.9% 0.007 258.0)",
+        "tonalRamp": [
+          "#090b0e",
+          "#232529",
+          "#404246",
+          "#5f6165",
+          "#808287",
+          "#a2a5aa",
+          "#c6c9ce",
+          "#ebeff3"
+        ]
+      },
+      "well": {
+        "role": "neutral",
+        "displayName": "Inset Well",
+        "canonical": "#07090b",
+        "oklch": "oklch(13.8% 0.006 245.0)",
+        "tonalRamp": [
+          "#090b0e",
+          "#232528",
+          "#3f4245",
+          "#5e6264",
+          "#7f8386",
+          "#a2a5a8",
+          "#c6cacd",
+          "#ebeff2"
+        ]
+      },
+      "control": {
+        "role": "neutral",
+        "displayName": "Control Black",
+        "canonical": "#0a0d10",
+        "oklch": "oklch(15.7% 0.008 248.4)",
+        "tonalRamp": [
+          "#090b0e",
+          "#222529",
+          "#3f4246",
+          "#5e6266",
+          "#7f8387",
+          "#a1a6aa",
+          "#c5cace",
+          "#eaeff4"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field Black",
+        "canonical": "#050608",
+        "oklch": "oklch(12.2% 0.006 261.6)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232528",
+          "#404245",
+          "#5f6165",
+          "#808286",
+          "#a3a5a9",
+          "#c7c9cd",
+          "#eceff3"
+        ]
+      },
+      "edge": {
+        "role": "neutral",
+        "displayName": "Seam Edge",
+        "canonical": "#262c34",
+        "oklch": "oklch(29.1% 0.017 255.7)",
+        "tonalRamp": [
+          "#070b12",
+          "#20262d",
+          "#3c434b",
+          "#5b626b",
+          "#7c838d",
+          "#9ea6b0",
+          "#c2cad4",
+          "#e7effa"
+        ]
+      },
+      "edge-hi": {
+        "role": "neutral",
+        "displayName": "Raised Edge",
+        "canonical": "#3a424d",
+        "oklch": "oklch(37.6% 0.022 256.4)",
+        "tonalRamp": [
+          "#060b14",
+          "#1e2630",
+          "#3b434e",
+          "#59626e",
+          "#7a8390",
+          "#9ca6b3",
+          "#c0cad8",
+          "#e5effd"
+        ]
+      },
+      "scale-white": {
+        "role": "neutral",
+        "displayName": "Scale White",
+        "canonical": "#f2efe8",
+        "oklch": "oklch(95.3% 0.010 87.5)",
+        "tonalRamp": [
+          "#0d0b07",
+          "#272520",
+          "#44423c",
+          "#64615b",
+          "#85827c",
+          "#a8a59e",
+          "#ccc9c2",
+          "#f1eee7"
+        ]
+      },
+      "bone": {
+        "role": "neutral",
+        "displayName": "Engraving Bone",
+        "canonical": "#e6dfd2",
+        "oklch": "oklch(90.6% 0.019 83.1)",
+        "tonalRamp": [
+          "#0f0a03",
+          "#2a241b",
+          "#474137",
+          "#676055",
+          "#888276",
+          "#aba498",
+          "#cfc8bc",
+          "#f5eee0"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Panel Text",
+        "canonical": "#c6c1b6",
+        "oklch": "oklch(81.2% 0.016 86.4)",
+        "tonalRamp": [
+          "#0e0b04",
+          "#28251c",
+          "#464238",
+          "#656157",
+          "#878278",
+          "#a9a59a",
+          "#cec9be",
+          "#f3eee3"
+        ]
+      },
+      "dim": {
+        "role": "neutral",
+        "displayName": "Unlit Legend",
+        "canonical": "#9d998f",
+        "oklch": "oklch(68.3% 0.015 88.7)",
+        "tonalRamp": [
+          "#0e0b05",
+          "#28251d",
+          "#454239",
+          "#656158",
+          "#868278",
+          "#a9a59b",
+          "#cdc9be",
+          "#f2eee3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The single h1 headline in the brief plate."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One section heading per sheet."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "League Gothic sub-heads in the sectors strip; footer wordmark voice."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All prose, in B612; capped at 64ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Engraved placards, dataplate keys, lamp legends."
+      },
+      "label-heading": {
+        "displayName": "Engraved Sub-head",
+        "purpose": "h3 sub-heads inside sheets."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Button and switch legends."
+      },
+      "status": {
+        "displayName": "Status",
+        "purpose": "Console training-status readout, coloured by level."
+      }
+    },
+    "shadows": [
+      {
+        "name": "plate",
+        "value": "inset 0 1px 0 #ffffff0f, inset 0 -1px 0 #000, 0 3px 10px #000a",
+        "purpose": "Every section plate."
+      },
+      {
+        "name": "gauge-tile",
+        "value": "inset 0 1px 0 #ffffff12, inset 0 -1px 0 #000, 0 3px 7px #000b",
+        "purpose": "The six instrument tiles."
+      },
+      {
+        "name": "bezel",
+        "value": "inset 0 0 0 1px #000, inset 0 4px 7px #000d, 0 1px 0 #ffffff14, 0 5px 9px #000c",
+        "purpose": "Metal ring around each dial."
+      },
+      {
+        "name": "dial-face",
+        "value": "0 0 0 2px #000, inset 0 6px 14px #000",
+        "purpose": "The SVG dial face inside the bezel."
+      },
+      {
+        "name": "control",
+        "value": "inset 0 1px 0 #ffffff12, 0 2px 4px #000a",
+        "purpose": "Buttons at rest."
+      },
+      {
+        "name": "control-pressed",
+        "value": "inset 0 2px 4px #000",
+        "purpose": "Buttons :active, with translateY(1px)."
+      },
+      {
+        "name": "recess-shallow",
+        "value": "inset 0 1px 2px #000",
+        "purpose": "Placards and dataplates."
+      },
+      {
+        "name": "recess-field",
+        "value": "inset 0 2px 4px #000",
+        "purpose": "Inputs and the checkbox."
+      },
+      {
+        "name": "recess-lamp",
+        "value": "inset 0 2px 5px #000",
+        "purpose": "Unlit annunciator lamps."
+      },
+      {
+        "name": "recess-well",
+        "value": "inset 0 2px 6px #000, 0 1px 0 #ffffff0f",
+        "purpose": "Photo viewing wells."
+      },
+      {
+        "name": "recess-tray",
+        "value": "inset 0 2px 8px #000",
+        "purpose": "The admission form tray."
+      },
+      {
+        "name": "lamp-glow-ok",
+        "value": "inset 0 1px 0 #ffffff80, 0 2px 16px #7cff9e59",
+        "purpose": "Lit ok lamp."
+      },
+      {
+        "name": "lamp-glow-caution",
+        "value": "inset 0 1px 0 #ffffff80, 0 2px 16px #ffb00059",
+        "purpose": "Lit caution lamp."
+      },
+      {
+        "name": "lamp-glow-warn",
+        "value": "inset 0 1px 0 #ffffff66, 0 2px 18px #ff4b3e66",
+        "purpose": "Lit warning lamp."
+      },
+      {
+        "name": "pilot-lamp-glow",
+        "value": "0 0 8px 1px #7cff9e99",
+        "purpose": "Primary button lamp on hover/focus and when done."
+      },
+      {
+        "name": "needle-glow",
+        "value": "drop-shadow(0 0 2.2px #7cff9ecc)",
+        "purpose": "Filter on dial needles (radium pointers use 2px #7cff9eaa)."
+      },
+      {
+        "name": "rail",
+        "value": "inset 0 -1px 0 #ffffff0a, 0 4px 14px #000c",
+        "purpose": "Sticky header."
+      },
+      {
+        "name": "console-sticky",
+        "value": "0 10px 18px #000d",
+        "purpose": "Console tray while sticky below 980px."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "All CSS state transitions."
+      },
+      {
+        "name": "duration-control",
+        "value": ".2s",
+        "purpose": "Button, link, input border transitions; .12s for press transform."
+      },
+      {
+        "name": "duration-lamp",
+        "value": ".25s",
+        "purpose": "Lamp lighting."
+      },
+      {
+        "name": "duration-dim",
+        "value": ".35s",
+        "purpose": "Dimmer brightness filter and knob cap rotation."
+      },
+      {
+        "name": "needle-spring",
+        "value": "accel = 70*(target-cur) - 12*vel; dt capped at 0.033s; settle at |Δ|,|v| < 0.03",
+        "purpose": "Damped spring driving needles, horizon and compass card."
+      },
+      {
+        "name": "power-on-test",
+        "value": "750ms full-scale sweep, all lamps lit",
+        "purpose": "Load sequence; skipped under reduced motion."
+      },
+      {
+        "name": "compass-wander",
+        "value": "45° + wander*(0.62 sin(t/2300) + 0.38 sin(t/870 + 1.3))",
+        "purpose": "Heading drift that grows with rounds."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition-duration .01ms; springs snap",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xs",
+        "value": "480px"
+      },
+      {
+        "name": "sm",
+        "value": "560px"
+      },
+      {
+        "name": "md",
+        "value": "760px"
+      },
+      {
+        "name": "lg",
+        "value": "980px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button (go)",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Radium switch with a pilot lamp, for actions that advance the story: admission, serve a round, submit.",
+      "html": "<button class=\"ds-btn ds-btn-go\" type=\"button\"><span class=\"ds-btn__lamp\" aria-hidden=\"true\"></span>Servir une tournée</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 18px 10px;font:400 .82rem/1.2 var(--engrave,\"B612\",sans-serif);letter-spacing:.06em;text-transform:uppercase;color:var(--bone,#e6dfd2);background:#0a0d10;border:1px solid var(--edge-hi,#3a424d);border-radius:4px;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff12,0 2px 4px #000a;transition:background-color .2s var(--ease,ease),border-color .2s var(--ease,ease),transform .12s var(--ease,ease),box-shadow .2s var(--ease,ease)}.ds-btn:hover{border-color:var(--bone,#e6dfd2);background:#12171d}.ds-btn:active{transform:translateY(1px);box-shadow:inset 0 2px 4px #000}.ds-btn:focus-visible{outline:2px solid var(--radium,#7cff9e);outline-offset:3px}.ds-btn-go{color:var(--radium,#7cff9e);border-color:#3f9a5c}.ds-btn-go:hover{border-color:var(--radium,#7cff9e);background:#0d1b13}.ds-btn__lamp{width:9px;height:9px;flex:none;border-radius:50%;border:1px solid currentColor;transition:background-color .2s,box-shadow .2s}.ds-btn-go:hover .ds-btn__lamp,.ds-btn-go:focus-visible .ds-btn__lamp{background:currentColor;box-shadow:0 0 8px 1px #7cff9e99}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Bone switch for reading, sharing, reset and the header Admission link.",
+      "html": "<button class=\"ds-btn\" type=\"button\">Lire les statuts</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 18px 10px;font:400 .82rem/1.2 var(--engrave,\"B612\",sans-serif);letter-spacing:.06em;text-transform:uppercase;color:var(--bone,#e6dfd2);background:#0a0d10;border:1px solid var(--edge-hi,#3a424d);border-radius:4px;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff12,0 2px 4px #000a;transition:background-color .2s var(--ease,ease),border-color .2s var(--ease,ease),transform .12s var(--ease,ease),box-shadow .2s var(--ease,ease)}.ds-btn:hover{border-color:var(--bone,#e6dfd2);background:#12171d}.ds-btn:active{transform:translateY(1px);box-shadow:inset 0 2px 4px #000}.ds-btn:focus-visible{outline:2px solid var(--radium,#7cff9e);outline-offset:3px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Recessed Field Black input with an engraved label; Radium focus, red error.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-f\">VO2max affichée par la montre</label><input id=\"ds-f\" type=\"number\" placeholder=\"52\"><p class=\"ds-hint\">Valeur affichée, non valeur déclarée.</p></div>",
+      "css": ".ds-field label{display:block;margin-bottom:7px;font:400 .76rem/1.3 var(--engrave,\"B612\",sans-serif);letter-spacing:.09em;text-transform:uppercase;color:var(--bone,#e6dfd2)}.ds-field input{width:100%;min-height:48px;padding:10px 12px;font:400 1rem/1.3 var(--body,\"B612\",sans-serif);color:var(--bone,#e6dfd2);background:#050608;border:1px solid var(--edge-hi,#3a424d);border-radius:4px;box-shadow:inset 0 2px 4px #000;transition:border-color .2s}.ds-field input:hover{border-color:var(--dim,#9d998f)}.ds-field input:focus-visible{outline:2px solid var(--radium,#7cff9e);outline-offset:1px;border-color:var(--radium,#7cff9e)}.ds-field input[aria-invalid=true]{border-color:var(--red,#ff4b3e)}.ds-hint{margin:6px 0 0;font-size:.84rem;color:var(--dim,#9d998f)}"
+    },
+    {
+      "name": "Header Rail",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Sticky brushed header with two screws, dial wordmark, engraved section links and an Admission switch.",
+      "html": "<header class=\"ds-rail\"><a class=\"ds-brand\" href=\"#\"><svg viewBox=\"0 0 32 32\" width=\"26\" height=\"26\" aria-hidden=\"true\"><circle cx=\"16\" cy=\"16\" r=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M16 4v3M16 25v3M4 16h3M25 16h3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M16 16 23.5 8.5\" stroke=\"#7cff9e\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"16\" r=\"2.2\" fill=\"currentColor\"/></svg><span>Garmin AlcoNyme</span></a><nav class=\"ds-nav\"><a href=\"#\">Statuts</a><a href=\"#\">Protocole</a><a href=\"#\">Zones</a></nav><a class=\"ds-rail__cta\" href=\"#\">Admission</a></header>",
+      "css": ".ds-rail{display:flex;align-items:center;gap:20px;min-height:58px;padding:6px 34px;border-bottom:1px solid #000;background:linear-gradient(180deg,#161c23,#0e1216);box-shadow:inset 0 -1px 0 #ffffff0a,0 4px 14px #000c}.ds-brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;font:400 .95rem/1 var(--engrave,\"B612\",sans-serif);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--bone,#e6dfd2);white-space:nowrap}.ds-nav{display:flex;margin-inline:auto}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font:400 .78rem/1 var(--engrave,\"B612\",sans-serif);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--dim,#9d998f);transition:color .2s}.ds-nav a:hover{color:var(--bone,#e6dfd2)}.ds-nav a:focus-visible,.ds-rail__cta:focus-visible{outline:2px solid var(--radium,#7cff9e);outline-offset:3px}.ds-rail__cta{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px 7px;font:400 .82rem/1.2 var(--engrave,\"B612\",sans-serif);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--bone,#e6dfd2);background:#0a0d10;border:1px solid var(--edge-hi,#3a424d);border-radius:4px}.ds-rail__cta:hover{border-color:var(--bone,#e6dfd2);background:#12171d}"
+    },
+    {
+      "name": "Plate",
+      "kind": "card",
+      "refersTo": "plate",
+      "description": "The base surface: grained blue-black gradient, seam edge, four slotted screws.",
+      "html": "<section class=\"ds-plate\"><h2>Protocole de séance</h2><p>Chaque séance se déroule selon la même liste de vérifications.</p></section>",
+      "css": ".ds-plate{padding:48px 40px;color:var(--text,#c6c1b6);font:400 1.0625rem/1.62 var(--body,'B612',sans-serif);border:1px solid var(--edge,#262c34);border-radius:6px;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.36' cy='.3' r='.85'%3E%3Cstop offset='0' stop-color='%23aab3be'/%3E%3Cstop offset='.5' stop-color='%234b535e'/%3E%3Cstop offset='1' stop-color='%2314181d'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='12' cy='12' r='11.6' fill='%23000'/%3E%3Ccircle cx='12' cy='12' r='10' fill='url(%23g)'/%3E%3Cg transform='rotate(-28 12 12)'%3E%3Crect x='3.2' y='9.9' width='17.6' height='4.2' rx='1' fill='%23020203'/%3E%3C/g%3E%3C/svg%3E\") 8px 8px/15px 15px no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.36' cy='.3' r='.85'%3E%3Cstop offset='0' stop-color='%23aab3be'/%3E%3Cstop offset='.5' stop-color='%234b535e'/%3E%3Cstop offset='1' stop-color='%2314181d'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='12' cy='12' r='11.6' fill='%23000'/%3E%3Ccircle cx='12' cy='12' r='10' fill='url(%23g)'/%3E%3Cg transform='rotate(-28 12 12)'%3E%3Crect x='3.2' y='9.9' width='17.6' height='4.2' rx='1' fill='%23020203'/%3E%3C/g%3E%3C/svg%3E\") calc(100% - 8px) 8px/15px 15px no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.36' cy='.3' r='.85'%3E%3Cstop offset='0' stop-color='%23aab3be'/%3E%3Cstop offset='.5' stop-color='%234b535e'/%3E%3Cstop offset='1' stop-color='%2314181d'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='12' cy='12' r='11.6' fill='%23000'/%3E%3Ccircle cx='12' cy='12' r='10' fill='url(%23g)'/%3E%3Cg transform='rotate(-28 12 12)'%3E%3Crect x='3.2' y='9.9' width='17.6' height='4.2' rx='1' fill='%23020203'/%3E%3C/g%3E%3C/svg%3E\") 8px calc(100% - 8px)/15px 15px no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.36' cy='.3' r='.85'%3E%3Cstop offset='0' stop-color='%23aab3be'/%3E%3Cstop offset='.5' stop-color='%234b535e'/%3E%3Cstop offset='1' stop-color='%2314181d'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='12' cy='12' r='11.6' fill='%23000'/%3E%3Ccircle cx='12' cy='12' r='10' fill='url(%23g)'/%3E%3Cg transform='rotate(-28 12 12)'%3E%3Crect x='3.2' y='9.9' width='17.6' height='4.2' rx='1' fill='%23020203'/%3E%3C/g%3E%3C/svg%3E\") calc(100% - 8px) calc(100% - 8px)/15px 15px no-repeat,linear-gradient(170deg,#141a21,#0f1318 38%,#0c1014);box-shadow:inset 0 1px 0 #ffffff0f,inset 0 -1px 0 #000,0 3px 10px #000a}.ds-plate h2{margin:0 0 .42em;font:400 clamp(2.3rem,4.4vw,3.6rem)/.95 var(--display,'League Gothic',sans-serif);letter-spacing:.012em;text-transform:uppercase;color:var(--bone,#e6dfd2)}.ds-plate p{margin:0;max-width:64ch}"
+    },
+    {
+      "name": "Placard",
+      "kind": "chip",
+      "refersTo": "placard",
+      "description": "Recessed engraved name plate that labels gauges, photographs and sectors.",
+      "html": "<p class=\"ds-placard\">Réunion de secteur · Image générée par&nbsp;IA</p>",
+      "css": ".ds-placard{width:fit-content;max-width:100%;margin:0;padding:5px 10px 4px;font:400 .7rem/1.25 var(--engrave,\"B612\",sans-serif);letter-spacing:.1em;text-transform:uppercase;color:var(--dim,#9d998f);background:#07090b;border:1px solid var(--edge,#262c34);border-radius:2px;box-shadow:inset 0 1px 2px #000}"
+    },
+    {
+      "name": "Annunciator Lamps",
+      "kind": "custom",
+      "refersTo": "lamp",
+      "description": "Engraved lamp tiles, unlit and lit in ok, caution and warn.",
+      "html": "<ul class=\"ds-lamps\"><li class=\"ds-lamp ds-lamp--ok is-lit\">Hydratation</li><li class=\"ds-lamp ds-lamp--caution is-lit\">Clés remises</li><li class=\"ds-lamp ds-lamp--caution\">Synchro différée</li><li class=\"ds-lamp ds-lamp--warn is-lit\">Retour à pied</li></ul>",
+      "css": ".ds-lamps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}.ds-lamp{display:grid;place-items:center;min-height:50px;padding:6px 8px;text-align:center;font:400 .7rem/1.25 var(--engrave,\"B612\",sans-serif);letter-spacing:.06em;text-transform:uppercase;color:var(--dim,#9d998f);background:#12161b;border:1px solid var(--edge,#262c34);border-radius:4px;box-shadow:inset 0 2px 5px #000;transition:background-color .25s,color .25s,box-shadow .25s}.ds-lamp.is-lit{color:#0a0703;border-color:#0000}.ds-lamp--ok.is-lit{background:var(--radium,#7cff9e);box-shadow:inset 0 1px 0 #ffffff80,0 2px 16px #7cff9e59}.ds-lamp--caution.is-lit{background:var(--amber,#ffb000);box-shadow:inset 0 1px 0 #ffffff80,0 2px 16px #ffb00059}.ds-lamp--warn.is-lit{background:var(--red,#ff4b3e);box-shadow:inset 0 1px 0 #ffffff66,0 2px 18px #ff4b3e66}"
+    },
+    {
+      "name": "Needle Gauge",
+      "kind": "custom",
+      "refersTo": "gauge-tile",
+      "description": "Riveted tile, metal bezel, 270-degree dial: bands r68, ticks r64-52, numerals r83 outside the ring, needle stops at r60.",
+      "html": "<div class=\"ds-gauge\"><div class=\"ds-gauge__bezel\"><svg viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Body Battery : 78 %\"><circle cx=\"100\" cy=\"100\" r=\"100\" fill=\"#090b0e\"/><path d=\"M51.92 148.08A68 68 0 0 1 32.84 89.36\" fill=\"none\" stroke=\"#ff4b3e\" stroke-width=\"4\"/><path d=\"M32.84 89.36A68 68 0 0 1 69.13 39.41\" fill=\"none\" stroke=\"#ffb000\" stroke-width=\"4\"/><path d=\"M69.13 39.41A68 68 0 0 1 148.08 148.08\" fill=\"none\" stroke=\"#5fd67a\" stroke-width=\"4\"/><line x1=\"54.75\" y1=\"145.25\" x2=\"63.23\" y2=\"136.77\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"45.43\" y1=\"133.44\" x2=\"50.55\" y2=\"130.3\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"39.13\" y1=\"119.78\" x2=\"50.55\" y2=\"116.07\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"36.2\" y1=\"105.02\" x2=\"42.18\" y2=\"104.55\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"36.79\" y1=\"89.99\" x2=\"48.64\" y2=\"91.87\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"40.87\" y1=\"75.51\" x2=\"46.41\" y2=\"77.8\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"48.22\" y1=\"62.38\" x2=\"57.93\" y2=\"69.44\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"58.44\" y1=\"51.33\" x2=\"62.33\" y2=\"55.9\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"70.94\" y1=\"42.98\" x2=\"76.39\" y2=\"53.67\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"85.06\" y1=\"37.77\" x2=\"86.46\" y2=\"43.6\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"100.0\" y1=\"36.0\" x2=\"100.0\" y2=\"48.0\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"114.94\" y1=\"37.77\" x2=\"113.54\" y2=\"43.6\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"129.06\" y1=\"42.98\" x2=\"123.61\" y2=\"53.67\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"141.56\" y1=\"51.33\" x2=\"137.67\" y2=\"55.9\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"151.78\" y1=\"62.38\" x2=\"142.07\" y2=\"69.44\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"159.13\" y1=\"75.51\" x2=\"153.59\" y2=\"77.8\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"163.21\" y1=\"89.99\" x2=\"151.36\" y2=\"91.87\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"163.8\" y1=\"105.02\" x2=\"157.82\" y2=\"104.55\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"160.87\" y1=\"119.78\" x2=\"149.45\" y2=\"116.07\" stroke=\"#f2efe8\" stroke-width=\"2\"/><line x1=\"154.57\" y1=\"133.44\" x2=\"149.45\" y2=\"130.3\" stroke=\"#aaa69c\" stroke-width=\"1.1\"/><line x1=\"145.25\" y1=\"145.25\" x2=\"136.77\" y2=\"136.77\" stroke=\"#f2efe8\" stroke-width=\"2\"/><g font-family=\"B612,sans-serif\" font-size=\"13.5\" fill=\"#f2efe8\" text-anchor=\"middle\" dominant-baseline=\"central\"><text x=\"41.31\" y=\"158.69\">0</text><text x=\"18.02\" y=\"87.02\">20</text><text x=\"62.32\" y=\"26.05\">40</text><text x=\"137.68\" y=\"26.05\">60</text><text x=\"181.98\" y=\"87.02\">80</text><text x=\"158.69\" y=\"158.69\">100</text></g><text x=\"100\" y=\"181\" font-family=\"B612,sans-serif\" font-size=\"12.5\" fill=\"#c6c1b6\" text-anchor=\"middle\">%</text><rect x=\"76\" y=\"133\" width=\"48\" height=\"25\" rx=\"2\" fill=\"#030405\" stroke=\"#2c323a\"/><text x=\"100\" y=\"146\" font-family=\"B612,sans-serif\" font-size=\"15\" fill=\"#e6dfd2\" text-anchor=\"middle\" dominant-baseline=\"central\">78</text><path d=\"M100 40l3.2 58-3.2 16-3.2-16z\" fill=\"#cdf7d3\" style=\"filter:drop-shadow(0 0 2.2px #7cff9ecc)\" transform=\"rotate(75.6 100 100)\"/><circle cx=\"100\" cy=\"100\" r=\"8.5\" fill=\"#050607\" stroke=\"#2c323a\" stroke-width=\"1.5\"/></svg></div><p class=\"ds-gauge__placard\">Body Battery</p></div>",
+      "css": ".ds-gauge{width:220px;display:flex;flex-direction:column;align-items:center;gap:9px;padding:10px 10px 9px;border:1px solid var(--edge,#262c34);border-radius:9px;background:linear-gradient(165deg,#181e26,#0c1014);box-shadow:inset 0 1px 0 #ffffff12,inset 0 -1px 0 #000,0 3px 7px #000b}.ds-gauge__bezel{width:100%;aspect-ratio:1;padding:5%;border-radius:50%;background:linear-gradient(145deg,#39414c,#0b0d10 46%,#0b0d10 58%,#252b33);box-shadow:inset 0 0 0 1px #000,inset 0 4px 7px #000d,0 1px 0 #ffffff14,0 5px 9px #000c}.ds-gauge svg{display:block;width:100%;height:100%;border-radius:50%;box-shadow:0 0 0 2px #000,inset 0 6px 14px #000}.ds-gauge__placard{margin:0;padding:5px 8px 4px;font:400 .72rem/1.25 var(--engrave,\"B612\",sans-serif);letter-spacing:.04em;text-transform:uppercase;color:var(--dim,#9d998f);background:#07090b;border:1px solid var(--edge,#262c34);border-radius:2px;box-shadow:inset 0 1px 2px #000}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Night-Flight Panel",
+    "overview": "Every surface is a piece of cockpit hardware seen with the cabin lights down. The page is a stack of matte blue-black plates held on by corner screws, separated by a 10 px strip of the darker panel behind them. Information is reported, never sold: dials with white tick scales and radium needles, annunciator lamps that light amber or red, engraved placards that name each instrument in small capitals. The register is the one PRODUCT.md demands, institutional and deadpan, and the visual system carries that seriousness by treating a bar session as telemetry.\n\nDensity is high in the first viewport and calm below. The deck (brief plate, instrument panel) is a working surface: six gauges, four lamps, a dimmer knob and a console all live at once. The sheets that follow are document plates: one heading in condensed display capitals, prose in B612, data in ruled lists and dataplates. Colour is almost entirely absent; light is the accent. Radium green, amber and red appear as emitted light (needles, lit lamps, status text), never as paint on large surfaces.\n\nThe system rejects the club-site arrangement of hero photo plus benefit cards. Photographs exist, but they sit inside inset viewing wells with an engraved caption, as exhibits on a plate, not as atmosphere.",
+    "keyCharacteristics": [
+      "Matte blue-black plates with grain, a top-left lit gradient, a 1 px seam edge and four slotted screws.",
+      "Light as the only accent: radium for nominal, amber for caution, red for warning.",
+      "Three faces with fixed jobs: League Gothic for headings, Routed Gothic for engraving, B612 for reading and every numeral.",
+      "Instruments are live SVG driven by a damped spring; motion is physical, never decorative.",
+      "French typography throughout: typographic apostrophes, non-breaking spaces before colons and inside guillemets."
+    ],
+    "rules": [
+      {
+        "name": "The Emitted Light Rule",
+        "body": "Radium, amber and red are light sources. They colour needles, lamps, readouts, small type and 1 px rims; they never fill a plate, a section or a large background. The only full-colour fills are a lit lamp and the form's result tint (#0c1810).",
+        "section": "colors"
+      },
+      {
+        "name": "The Annunciator Order Rule",
+        "body": "Green, amber, red mean nominal, caution, warning, in that order, everywhere: dial bands, lamps, status text. Never use amber or red decoratively.",
+        "section": "colors"
+      },
+      {
+        "name": "The Numerals Fall Through Rule",
+        "body": "Routed Gothic is declared with `unicode-range: U+0-2F, U+3A-10FFFF`, which excludes the ASCII digits 0 to 9. Every numeral set in the engraving stack therefore renders in B612, whose 1 has a flag and whose 0 is distinct from O. Keep the range; never let the engraving face draw a figure.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tight Engraving Rule",
+        "body": "Engraved capitals are tracked between 0.03em and 0.1em; the narrow I detaches from its neighbours beyond that. Long or narrow placards (gauge placards) drop to 0.04em. The only wider value in the build is the header wordmark (0.14em, 0.09em below 760 px).",
+        "section": "typography"
+      },
+      {
+        "name": "The Three Jobs Rule",
+        "body": "League Gothic only for headings and the wordmark; Routed Gothic only for engraved labels, controls and readouts; B612 for everything read as sentences. No face crosses into another's job.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ten-Pixel Seam Rule",
+        "body": "Plates are separated by exactly 10 px of panel showing through. Do not draw seam lines between plates and do not let two plates touch.",
+        "section": "layout"
+      },
+      {
+        "name": "The Instruments Stay in View Rule",
+        "body": "On narrow screens the control that changes the instruments sticks just under the header, so the user always sees the gauges respond.",
+        "section": "layout"
+      },
+      {
+        "name": "The Lit-From-Above Rule",
+        "body": "Highlights sit on the top edge and shadows on the bottom edge, everywhere, including the screw heads (highlight arc upper left). Never light a surface from another direction.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Only Glow Rule",
+        "body": "Glow is reserved for emitted light: needles (`drop-shadow(0 0 2.2px #7cff9ecc)`), lit lamps, the primary button's lamp on hover. Nothing else glows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Fastener Rule",
+        "body": "Slotted screws on plates and the header, rivets on gauge tiles, nothing on controls. A new top-level surface is a plate and gets four screws.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** build every new top-level section as a plate: Matte Plate gradient with grain, 1 px Seam Edge, 6px radius, four slotted screws, separated from its neighbours by a 10 px gap.",
+      "**Do** report state with instruments and lamps (dials, readouts, annunciators) before reaching for prose or cards.",
+      "**Do** keep green, amber and red in nominal, caution, warning order, and use them only as emitted light.",
+      "**Do** set every numeral in B612, through the engraving stack's unicode-range fall-through, with tabular figures in readouts and counters.",
+      "**Do** keep engraved capitals between 0.03em and 0.1em tracking.",
+      "**Do** keep needles inside the tick ring and numerals outside it.",
+      "**Do** drive instrument motion with the damped spring (stiffness 70, damping 12) and `cubic-bezier(.16, 1, .3, 1)` for CSS state changes, and snap values under reduced motion.",
+      "**Do** write copy in French with typographic apostrophes (’) and non-breaking spaces before colons and inside guillemets."
+    ],
+    "donts": [
+      "**Don't** fill a plate, section or large area with radium, amber or red.",
+      "**Don't** draw seam lines between plates or let plates touch; the 10 px panel gap is the seam.",
+      "**Don't** let Routed Gothic draw digits, and don't widen engraving tracking past 0.1em.",
+      "**Don't** put screws on gauge tiles or rivets on plates.",
+      "**Don't** add a hero photograph or a row of benefit cards; photographs go in recessed wells with a placard caption.",
+      "**Don't** use hard offset shadows, gradient text, coloured side stripes, kicker labels above headings, glyph icons or system display faces.",
+      "**Don't** light surfaces from any direction but above."
+    ]
+  }
+}
