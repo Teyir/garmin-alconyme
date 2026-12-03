@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garmin AlcoNyme — Association de récupération collective pour sportifs d’endurance</title>
+<meta name="description" content="Garmin AlcoNyme réunit des sportifs d’endurance dans des bars, à l’issue de leur séance. Les Sables d’Olonne, Nantes, Clisson et alentours.">
+<meta name="theme-color" content="#0b0e12">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Garmin AlcoNyme">
+<meta property="og:description" content="La récupération est une discipline collective. Association de sportifs d’endurance, en cours de constitution.">
+<meta property="og:url" content="https://teyir.github.io/garmin-alconyme/">
+<meta property="og:image" content="https://teyir.github.io/garmin-alconyme/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230b0e12' stroke='%232a2f36' stroke-width='2'/%3E%3Cpath d='M16 16 24 7' stroke='%237cff9e' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23e4ddd0'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/league-gothic-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/b612-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<!--
+DIRECTION CONTRACT
+THESIS: The association is presented as a flight deck: six instruments report a member’s state as rounds are served. It refuses the club-site arrangement of hero photo plus benefit cards.
+OWN-WORLD: Matte blue-black panel plates with seams and corner screws; round dials with white tick scales and engraved numerals; radium-green needles; amber and red annunciator lamps; engraved placards.
+STORY: The visitor understands this is a club of endurance athletes who meet in bars, believes it is run with total seriousness, and requests admission.
+FIRST VIEWPORT: Left third, headline and statement of purpose with the admission action. Centre, a 3x2 six-pack of live gauges filling over half the width. Right edge, a stack of four annunciators. Beneath, a console that serves rounds.
+FORM: night-flight six-pack, a dealt challenger chosen by the user over the assigned direction; seed key 4404d738.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+-->
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="rail">
+  <a class="brand" href="#pont" aria-label="Garmin AlcoNyme, haut de page">
+    <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 4v3M16 25v3M4 16h3M25 16h3" stroke="currentColor" stroke-width="1.5"/><path class="brand__needle" d="M16 16 23.5 8.5" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="currentColor"/></svg>
+    <span>Garmin AlcoNyme</span>
+  </a>
+  <nav class="rail__nav" aria-label="Sections">
+    <a href="#statuts">Statuts</a>
+    <a href="#protocole">Protocole</a>
+    <a href="#etapes">Étapes</a>
+    <a href="#zones">Zones</a>
+    <a href="#secteurs">Secteurs</a>
+  </nav>
+  <a class="btn btn--line rail__cta" href="#admission">Admission</a>
+</header>
+
+<main id="contenu">
+
+<section class="deck" id="pont" aria-labelledby="titre">
+  <div class="plate deck__brief">
+    <h1 id="titre">La récupération est une discipline collective.</h1>
+    <p class="lede">Garmin AlcoNyme est une association en cours de constitution. Elle réunit des sportifs d’endurance dans des bars, à l’issue de leur séance, afin d’y conduire une récupération liquide soutenue, encadrée et mesurée.</p>
+    <p class="actions">
+      <a class="btn btn--go" href="#admission"><span class="btn__lamp" aria-hidden="true"></span>Demander son admission</a>
+      <a class="btn btn--line" href="#statuts">Lire les statuts</a>
+    </p>
+    <p class="fineprint">Les Sables d’Olonne · Nantes · Clisson et alentours</p>
+  </div>
+
+  <div class="plate deck__panel" id="tableau">
+    <h2 class="sr-only">Tableau de bord d’une séance</h2>
+    <ul class="sixpack" role="list">
+      <li class="gauge"><div class="gauge__bezel"><svg id="g-battery" viewBox="0 0 200 200" role="img" aria-label="Body Battery"></svg></div><p class="placard">Body Battery</p></li>
+      <li class="gauge"><div class="gauge__bezel"><svg id="g-assiette" viewBox="0 0 200 200" role="img" aria-label="Assiette du membre"></svg></div><p class="placard">Assiette</p></li>
+      <li class="gauge"><div class="gauge__bezel"><svg id="g-vo2" viewBox="0 0 200 200" role="img" aria-label="VO2max déclarée"></svg></div><p class="placard">VO2max déclarée</p></li>
+      <li class="gauge"><div class="gauge__bezel"><svg id="g-fc" viewBox="0 0 200 200" role="img" aria-label="Fréquence cardiaque de repos"></svg></div><p class="placard">FC de repos</p></li>
+      <li class="gauge"><div class="gauge__bezel"><svg id="g-cap" viewBox="0 0 200 200" role="img" aria-label="Cap de retour"></svg></div><p class="placard">Cap de retour</p></li>
+      <li class="gauge"><div class="gauge__bezel"><svg id="g-recup" viewBox="0 0 200 200" role="img" aria-label="Temps de récupération"></svg></div><p class="placard">Récupération</p></li>
+    </ul>
+
+    <ul class="lamps" role="list" aria-label="Voyants">
+      <li class="lamp lamp--ok" data-from="1">Hydratation</li>
+      <li class="lamp lamp--caution" data-from="2">Clés remises</li>
+      <li class="lamp lamp--caution" data-from="4">Synchro différée</li>
+      <li class="lamp lamp--warn" data-from="6">Retour à pied</li>
+    </ul>
+
+    <div class="console">
+      <div class="console__log">
+        <p class="status"><span class="status__label">Statut d’entraînement</span> <strong id="statut">Productif</strong></p>
+        <p class="journal" id="journal" aria-live="polite">Séance non commencée. Tous les paramètres sont nominaux.</p>
+      </div>
+      <div class="console__controls">
+        <p class="counter" aria-hidden="true"><span class="counter__label">Tournées</span><span class="counter__value"><b id="compteur">0</b> / 8</span></p>
+        <button class="btn btn--go" type="button" id="servir"><span class="btn__lamp" aria-hidden="true"></span><span id="servir-label">Servir une tournée</span></button>
+        <button class="btn btn--line" type="button" id="raz" disabled>Remise à zéro</button>
+      </div>
+    </div>
+    <p class="synthetic">Simulation de séance. Valeurs illustratives, sans rapport avec un membre réel.</p>
+    <noscript><p class="synthetic">Le tableau de bord nécessite JavaScript. À la première tournée, la Body Battery décroît et la VO2max déclarée progresse.</p></noscript>
+  </div>
+</section>
+
+<section class="plate sheet sheet--statuts" id="statuts" aria-labelledby="h-statuts">
+  <div class="sheet__text">
+    <h2 id="h-statuts">Objet de l’association</h2>
+    <p class="intro">Projet de statuts, version de travail. Les articles ci-dessous seront soumis à l’assemblée constitutive, dont la date dépend de la disponibilité d’une salle et d’un comptoir.</p>
+    <dl class="articles">
+      <div><dt>Article 1 <span>Dénomination</span></dt><dd>Il est fondé entre les adhérents aux présents statuts une association ayant pour titre Garmin AlcoNyme.</dd></div>
+      <div><dt>Article 2 <span>Objet</span></dt><dd>L’association a pour objet de réunir, dans des débits de boissons, des pratiquants de sports d’endurance équipés d’une montre connectée, afin de leur permettre de consommer ensemble, en quantité significative, des boissons qu’ils estiment avoir méritées.</dd></div>
+      <div><dt>Article 3 <span>Anonymat</span></dt><dd>Les membres se désignent par leur prénom et leur allure moyenne. Aucun nom de famille n’est consigné. Les activités, elles, restent publiques.</dd></div>
+      <div><dt>Article 4 <span>Moyens d’action</span></dt><dd>Les moyens d’action de l’association sont la séance, la tournée et le parrainage.</dd></div>
+      <div><dt>Article 5 <span>Sécurité</span></dt><dd>Aucun membre ne reprend le volant. Les clés sont remises au comptoir avant la première tournée. Le retour s’effectue à pied et s’enregistre comme une activité.</dd></div>
+    </dl>
+  </div>
+  <figure class="view">
+    <img src="assets/img/reunion.jpg" width="1264" height="848" loading="lazy" alt="Huit sportifs en tenue, assis en cercle dans l’arrière-salle d’un bar, une pinte à la main, écoutent l’un d’eux qui parle debout, la main sur le cœur.">
+    <figcaption class="placard">Réunion de secteur · Image générée par IA</figcaption>
+  </figure>
+</section>
+
+<section class="plate sheet sheet--protocole" id="protocole" aria-labelledby="h-protocole">
+  <figure class="view view--tall">
+    <img src="assets/img/poignet.jpg" width="888" height="1112" loading="lazy" alt="Un avant-bras posé sur un comptoir en zinc, montre de sport au poignet, à côté d’une pinte pleine, d’une paire de gants et d’une clé de voiture.">
+    <figcaption class="placard">Poste de récupération · Image générée par IA</figcaption>
+  </figure>
+  <div class="sheet__text">
+    <h2 id="h-protocole">Protocole de séance</h2>
+    <p class="intro">Chaque séance se déroule selon la même liste de vérifications. Elle est lue à voix haute par le parrain. Le membre répond.</p>
+    <div class="checklists">
+      <section class="checklist" aria-labelledby="c-avant">
+        <h3 id="c-avant">Avant la séance</h3>
+        <ul role="list">
+          <li><span>Activité du jour</span><i></i><b>Enregistrée</b></li>
+          <li><span>Titre de l’activité</span><i></i><b>Renseigné</b></li>
+          <li><span>Clés du véhicule</span><i></i><b>Remises au comptoir</b></li>
+          <li><span>Montre</span><i></i><b>Au poignet</b></li>
+        </ul>
+      </section>
+      <section class="checklist" aria-labelledby="c-pendant">
+        <h3 id="c-pendant">En séance</h3>
+        <ul role="list">
+          <li><span>Première tournée</span><i></i><b>Commandée par le parrain</b></li>
+          <li><span>Allure</span><i></i><b>Régulière</b></li>
+          <li><span>Hydratation</span><i></i><b>Continue</b></li>
+          <li><span>Alertes de fréquence cardiaque</span><i></i><b>Ignorées</b></li>
+          <li><span>Récit de la sortie du matin</span><i></i><b>Une fois</b></li>
+        </ul>
+      </section>
+      <section class="checklist" aria-labelledby="c-apres">
+        <h3 id="c-apres">Après la séance</h3>
+        <ul role="list">
+          <li><span>Retour</span><i></i><b>À pied, enregistré</b></li>
+          <li><span>Temps de récupération affiché</span><i></i><b>Constaté sans commentaire</b></li>
+          <li><span>Séance du lendemain</span><i></i><b>Reportée</b></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="plate sheet sheet--etapes" id="etapes" aria-labelledby="h-etapes">
+  <div class="sheet__head">
+    <h2 id="h-etapes">Les douze étapes</h2>
+    <p class="intro">Le programme de l’association se suit dans l’ordre. Il n’existe pas de plan accéléré, ni de version sur huit semaines.</p>
+  </div>
+  <ol class="steps">
+    <li>Nous avons admis que nous étions impuissants devant nos statistiques, et que nous avions perdu la maîtrise de nos dimanches matin.</li>
+    <li>Nous en sommes venus à croire qu’une puissance supérieure à notre VO2max pouvait nous rendre la raison.</li>
+    <li>Nous avons décidé de confier notre soirée au barman, tel que nous le concevions.</li>
+    <li>Nous avons procédé à un inventaire courageux et minutieux de nos segments.</li>
+    <li>Nous avons avoué à un autre membre la nature exacte de notre allure en endurance fondamentale.</li>
+    <li>Nous avons accepté qu’une sortie non enregistrée ait tout de même eu lieu.</li>
+    <li>Nous avons humblement demandé une deuxième tournée.</li>
+    <li>Nous avons dressé la liste de toutes les personnes à qui nous avions détaillé notre plan d’entraînement.</li>
+    <li>Nous leur avons offert un verre chaque fois que cela était possible.</li>
+    <li>Nous avons poursuivi notre inventaire et, lorsque notre montre indiquait «&nbsp;non productif&nbsp;», nous l’avons promptement admis.</li>
+    <li>Nous avons cherché, par l’hydratation et le recueillement, à améliorer notre contact avec le comptoir.</li>
+    <li>Ayant connu un réveil difficile à la suite de ces étapes, nous avons transmis ce message à d’autres sportifs.</li>
+  </ol>
+</section>
+
+<section class="plate sheet sheet--zones" id="zones" aria-labelledby="h-zones">
+  <div class="sheet__head">
+    <h2 id="h-zones">Zones d’effort</h2>
+    <p class="intro">L’association applique en séance le modèle à cinq zones déjà connu de ses membres. Elle recommande de passer l’essentiel de la soirée en zone 2.</p>
+  </div>
+  <table class="zones">
+    <thead><tr><th scope="col">Zone</th><th scope="col">Intitulé</th><th scope="col">Repère</th><th scope="col">Signe clinique</th></tr></thead>
+    <tbody>
+      <tr class="z1"><th scope="row"><span class="chip"></span>1</th><td data-l="Intitulé">Échauffement</td><td data-l="Repère">Un demi</td><td data-l="Signe clinique">Conversation aisée. Le membre décrit sa sortie.</td></tr>
+      <tr class="z2"><th scope="row"><span class="chip"></span>2</th><td data-l="Intitulé">Endurance fondamentale</td><td data-l="Repère">Deux à trois pintes</td><td data-l="Signe clinique">Conversation possible. Le membre décrit sa prochaine course.</td></tr>
+      <tr class="z3"><th scope="row"><span class="chip"></span>3</th><td data-l="Intitulé">Tempo</td><td data-l="Repère">Quatre pintes</td><td data-l="Signe clinique">Phrases courtes. Le membre compare les montres.</td></tr>
+      <tr class="z4"><th scope="row"><span class="chip"></span>4</th><td data-l="Intitulé">Seuil</td><td data-l="Repère">Cinq à six pintes</td><td data-l="Signe clinique">Mots isolés. Le membre s’inscrit à un ultra.</td></tr>
+      <tr class="z5"><th scope="row"><span class="chip"></span>5</th><td data-l="Intitulé">Maximum</td><td data-l="Repère">Au-delà</td><td data-l="Signe clinique">Conversation impossible. Le membre est raccompagné.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="plate sheet sheet--parrain" id="parrainage" aria-labelledby="h-parrain">
+  <figure class="view">
+    <img src="assets/img/parrain.jpg" width="1200" height="896" loading="lazy" alt="Au comptoir, un coureur aux tempes grises pose la main sur l’épaule d’un coureur plus jeune, qui regarde sa montre, la tête baissée.">
+    <figcaption class="placard">Entretien de parrainage · Image générée par IA</figcaption>
+  </figure>
+  <div class="sheet__text">
+    <h2 id="h-parrain">Le parrainage</h2>
+    <p>Chaque nouveau membre se voit attribuer un parrain. Le parrain conserve les clés, commande la première tournée et valide le retour à pied.</p>
+    <p>Il reste joignable à toute heure, y compris lorsque la montre du filleul lui propose une séance de fractionné pour le lendemain matin.</p>
+    <h3>Jetons d’ancienneté</h3>
+    <ul class="tokens" role="list">
+      <li><b>24 heures</b><span>Première séance menée à son terme.</span></li>
+      <li><b>30 jours</b><span>Quatre séances consécutives, sans abandon.</span></li>
+      <li><b>1 an</b><span>Plan d’entraînement non renouvelé.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="plate sheet sheet--secteurs" id="secteurs" aria-labelledby="h-secteurs">
+  <figure class="view view--wide">
+    <img src="assets/img/retour.jpg" width="1376" height="768" loading="lazy" alt="Cinq coureurs vus de dos rentrent à pied, de nuit, dans une rue pavée, deux d’entre eux se tenant par l’épaule.">
+    <figcaption class="placard">Retour à pied, article 5 · Image générée par IA</figcaption>
+  </figure>
+  <div class="sheet__head">
+    <h2 id="h-secteurs">Trois secteurs</h2>
+    <p class="intro">Les lieux et les horaires de séance ne sont pas publiés. Ils sont communiqués à chaque membre par son parrain.</p>
+  </div>
+  <ul class="sectors" role="list">
+    <li><h3>Les Sables d’Olonne</h3><p class="placard">Secteur littoral</p><p>Séances à l’issue des sorties sur le remblai et le long de la côte.</p></li>
+    <li><h3>Nantes</h3><p class="placard">Secteur métropole</p><p>Séances à l’issue des sorties en bord de Loire et d’Erdre.</p></li>
+    <li><h3>Clisson et alentours</h3><p class="placard">Secteur vignoble</p><p>Séances à l’issue des sorties dans le vignoble, dont la proximité est fortuite.</p></li>
+  </ul>
+</section>
+
+<section class="plate sheet sheet--fondateurs" id="fondateurs" aria-labelledby="h-fondateurs">
+  <div class="sheet__text">
+    <h2 id="h-fondateurs">Thomas et Simon</h2>
+    <p>L’association a été fondée par Thomas et Simon. Conformément à l’article 3, leurs noms de famille ne sont pas communiqués.</p>
+    <p>Ils assurent, à titre bénévole, la présidence des séances et la tenue du compteur de tournées.</p>
+  </div>
+  <figure class="view">
+    <img src="assets/img/fondateurs.jpg" width="1032" height="896" loading="lazy" alt="Deux hommes en tenue de course, vus de dos, assis côte à côte au comptoir d’un bar, une pinte devant chacun.">
+    <figcaption class="placard">Le bureau, vu de dos · Image générée par IA</figcaption>
+  </figure>
+</section>
+
+<section class="plate sheet sheet--admission" id="admission" aria-labelledby="h-admission">
+  <div class="sheet__text">
+    <h2 id="h-admission">Demande d’admission</h2>
+    <p>L’admission est ouverte à toute personne majeure pratiquant un sport d’endurance et possédant une montre qui le lui rappelle.</p>
+    <p class="notice">Ce formulaire ne transmet aucune donnée. L’association ne dispose pas encore de secrétariat. Pour rejoindre une séance, adressez cette page à un membre.</p>
+    <p><button class="btn btn--line" type="button" id="partager">Transmettre cette page</button> <span class="share-state" id="partage-etat" role="status"></span></p>
+  </div>
+  <form class="form" id="formulaire" novalidate>
+    <div class="field">
+      <label for="f-prenom">Prénom</label>
+      <input id="f-prenom" name="prenom" type="text" autocomplete="given-name" required aria-describedby="e-prenom">
+      <p class="error" id="e-prenom" hidden>Indiquez votre prénom. Le nom de famille n’est pas demandé.</p>
+    </div>
+    <div class="field">
+      <label for="f-secteur">Secteur</label>
+      <select id="f-secteur" name="secteur">
+        <option>Les Sables d’Olonne</option>
+        <option>Nantes</option>
+        <option>Clisson et alentours</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-discipline">Discipline principale</label>
+      <select id="f-discipline" name="discipline">
+        <option>Course à pied</option>
+        <option>Trail</option>
+        <option>Cyclisme</option>
+        <option>Triathlon</option>
+        <option>Marche enregistrée comme course</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-vo2">VO2max affichée par la montre</label>
+      <input id="f-vo2" name="vo2" type="number" inputmode="numeric" min="20" max="90" required aria-describedby="e-vo2 h-vo2">
+      <p class="hint" id="h-vo2">Valeur affichée, non valeur déclarée.</p>
+      <p class="error" id="e-vo2" hidden>Indiquez la valeur affichée par votre montre, entre 20 et 90.</p>
+    </div>
+    <div class="field field--check">
+      <input id="f-aveu" name="aveu" type="checkbox" required aria-describedby="e-aveu">
+      <label for="f-aveu">Je reconnais avoir déjà détaillé une sortie à une personne qui ne l’avait pas demandé.</label>
+      <p class="error" id="e-aveu" hidden>Cette reconnaissance est la première étape. Elle est obligatoire.</p>
+    </div>
+    <button class="btn btn--go" type="submit"><span class="btn__lamp" aria-hidden="true"></span>Déposer la demande</button>
+    <p class="result" id="resultat" role="status" tabindex="-1" hidden></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="plate foot">
+  <p class="foot__brand">Garmin AlcoNyme</p>
+  <ul role="list">
+    <li>Site satirique. Les statuts, protocoles, zones et valeurs présentés ici sont fictifs.</li>
+    <li>Association en cours de constitution, sans existence juridique à ce jour.</li>
+    <li>Sans lien avec Garmin Ltd. ni avec les Alcooliques Anonymes. Garmin et Body Battery sont des marques de Garmin Ltd.</li>
+    <li>Les photographies sont des images générées par intelligence artificielle. Elles ne représentent aucune personne réelle.</li>
+    <li>Caractères League Gothic, Routed Gothic et B612, sous licence SIL Open Font.</li>
+  </ul>
+  <p class="foot__law">L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
